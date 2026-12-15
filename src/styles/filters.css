@@ -1,0 +1,15 @@
+.search { flex: 1; min-width: 0; }
+.search__label { display: block; font-weight: 600; margin-bottom: 0.3rem; font-size: 0.9rem; }
+.search__box { position: relative; display: flex; align-items: center; }
+.search__icon { position: absolute; left: 1rem; pointer-events: none; }
+.search__input { width: 100%; padding: 0.75rem 2.75rem; border-radius: 999px; border: 1px solid var(--color-border); background: var(--color-surface); color: var(--color-text); font: inherit; }
+.search__input::placeholder { color: var(--color-muted); opacity: 1; }
+.search__clear { position: absolute; right: 0.5rem; width: 32px; height: 32px; border: 0; border-radius: 50%; background: transparent; color: var(--color-muted); cursor: pointer; }
+.search__clear:hover { background: var(--color-bg-alt); }
+.chips { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0 1.5rem; }
+.chip { padding: 0.4rem 1rem; border-radius: 999px; border: 1px solid var(--color-border); background: var(--color-surface); color: var(--color-text); font: inherit; font-size: 0.9rem; cursor: pointer; }
+.chip:hover { border-color: var(--color-primary); }
+.chip--active { background: var(--color-primary); border-color: var(--color-primary); color: var(--color-on-primary); }
+.sort { display: flex; flex-direction: column; gap: 0.3rem; }
+.sort label { font-weight: 600; font-size: 0.9rem; }
+.sort select { padding: 0.75rem 1rem; border-radius: 999px; border: 1px solid var(--color-border); background: var(--color-surface); color: var(--color-text); font: inherit; }

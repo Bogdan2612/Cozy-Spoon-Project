@@ -1,0 +1,4 @@
+.toolbar { display: flex; gap: 1rem; align-items: flex-end; flex-wrap: wrap; }
+.toolbar .sort { min-width: 180px; }
+.results-count { color: var(--color-muted); margin-bottom: 1rem; }
+@media (max-width: 600px) { .toolbar .sort { width: 100%; } }

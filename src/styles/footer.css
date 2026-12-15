@@ -1,0 +1,5 @@
+.footer { background: var(--color-footer); color: var(--color-footer-text); padding: 2rem 0; margin-top: 3rem; }
+.footer__inner p { margin: 0 0 0.4rem; }
+.footer__brand { font-family: var(--font-heading); font-size: 1.25rem; }
+.footer__text { font-size: 0.9rem; }
+.footer a { color: #f0c79a; }
